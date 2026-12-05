@@ -1,16 +1,15 @@
-## Hi there 👋
+# Jana Hani Soqati
 
-<!--
-**janahani1425/janahani1425** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+مصممة وقائدة اعلامية، طالبة كيمياء صناعية في جامعة ام القرى ومهتمة بتجربة المستخدم UI/UX
 
-Here are some ideas to get you started:
+## مشاريعي
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Hayyak | حياك** منصة دعوات رقمية بديتها لنادي العلوم واطورها الحين لمنصة عامة
+- **REJECT2VALUE** مشروع يحول مياه الرفض من التناضح العكسي لمورد باستخدام تحليل التركيب والـ AI، قدت فيه فريق HydroNova في هاكاثون مياهثون
+- **SCinvites** منصة دعوات نادي العلوم
+- **Eloria Story** موقعي الشخصي لكتابة ونشر رواياتي
+- **Mahereen** صفحة تجمع مواقع ومشاريع عائلتي في مكان واحد
+
+## تواصل
+
+[Portfolio](https://janadesigneportfolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/jana-soqati-755734297) · [X](https://x.com/jana__1425)
