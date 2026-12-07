@@ -1,11 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&section=header&color=0:3e4e80,35:6c5e96,70:c27a98,100:f09a84" alt="" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/janahani1425">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=c27a98&fontSize=54&height=90&width=666&text=Hello!%20I'm%20Jana%20%F0%9F%8C%B8" alt="Hello! I&#39;m Jana 🌸" />
-  </a>
+  <img src="assets/header.png" alt="جنى: a room at sunset. Through the window, the name جنى stands on the horizon like mountains; beside it hangs a Designer ID card. Hello, I'm Jana, designer and content creator." width="100%" />
 </p>
 
 <p align="center">
@@ -34,8 +28,8 @@ Designer and media lead, into UI/UX. I make vlogs, design visual identities, and
 - **Hayyak | حياك** منصة دعوات رقمية بديتها لنادي العلوم وأطورها الحين لمنصة عامة
 - **REJECT2VALUE** مشروع يحول مياه الرفض من التناضح العكسي لمورد باستخدام تحليل التركيب والـ AI، قدت فيه فريق HydroNova في هاكاثون مياهثون
 - **SCinvites** منصة دعوات نادي العلوم
-- **Eloria Story** موقع لكتابة ونشر القصص والروايات
-- **Mahereen** صفحة تجمع مجموعة مواقع ومشاريع في مكان واحد
+- **Eloria Story** موقع لكتابة ونشر القصص والروايات · [الموقع](https://janahani1425.github.io/Eloria-Story/) · [GitHub](https://github.com/janahani1425/Eloria-Story)
+- **Mahereen** صفحة تجمع مجموعة مواقع ومشاريع في مكان واحد · [GitHub](https://github.com/janahani1425/maheren)
 
 </div>
 
