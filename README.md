@@ -16,11 +16,11 @@
 
 <div dir="rtl">
 
-مصممة وقائدة إعلامية، طالبة كيمياء صناعية في جامعة أم القرى، ومهتمة بتجربة المستخدم UI/UX.
+مصممة وقائدة إعلامية، ومهتمة بتجربة المستخدم UI/UX والتقنية.
 
 </div>
 
-Designer and media lead, industrial chemistry student, and into UI/UX. I make vlogs, design visual identities, and build things with code and AI.
+Designer and media lead, into UI/UX. I make vlogs, design visual identities, and build things with code and AI.
 
 🔭 &nbsp;I'm currently working on **[Yugure 🌸](https://github.com/janahani1425/yugure)**, a pixel-art sunset wallpaper for macOS  
 🌱 &nbsp;I'm currently learning **motion graphics and building with AI**  
@@ -34,8 +34,8 @@ Designer and media lead, industrial chemistry student, and into UI/UX. I make vl
 - **Hayyak | حياك** منصة دعوات رقمية بديتها لنادي العلوم وأطورها الحين لمنصة عامة
 - **REJECT2VALUE** مشروع يحول مياه الرفض من التناضح العكسي لمورد باستخدام تحليل التركيب والـ AI، قدت فيه فريق HydroNova في هاكاثون مياهثون
 - **SCinvites** منصة دعوات نادي العلوم
-- **Eloria Story** موقعي الشخصي لكتابة ونشر رواياتي
-- **Mahereen** صفحة تجمع مواقع ومشاريع عائلتي في مكان واحد
+- **Eloria Story** موقع لكتابة ونشر القصص والروايات
+- **Mahereen** صفحة تجمع مجموعة مواقع ومشاريع في مكان واحد
 
 </div>
 
