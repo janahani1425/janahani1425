@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" alt="Pixel-art sunset from Yugure: a sakura tree, a snowy mountain and a golden field, with a Designer ID card for جنى hanging in front. Hello, I am Jana, designer and content creator." width="100%" />
+  <img src="assets/header.png" alt="Pixel-art sunset from Yugure: a sakura tree, a snowy mountain and a golden field, with a Designer ID card for جنى hanging from a sakura branch. Hello, I am Jana, designer and content creator." width="100%" />
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@ Designer and media lead, into UI/UX. I make vlogs, design visual identities, and
 
 <div dir="rtl">
 
-- **Hayyak | حياك** منصة دعوات رقمية بديتها لنادي العلوم وأطورها الحين لمنصة عامة
+- **Hayyak | حياك** منصة دعوات رقمية عامة، يقدر أي أحد يصمم فيها دعوته ويشاركها
 - **REJECT2VALUE** مشروع يحول مياه الرفض من التناضح العكسي لمورد باستخدام تحليل التركيب والـ AI، قدت فيه فريق HydroNova في هاكاثون مياهثون
 - **Yugure** خلفية حيّة للماك بستايل البكسل آرت: غروب وساكورا وطبيعة ترقص على الموسيقى · [GitHub](https://github.com/janahani1425/yugure)
 - **SCinvites** منصة دعوات نادي العلوم
