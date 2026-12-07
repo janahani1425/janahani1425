@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" alt="جنى: a room at sunset. Through the window, the name جنى stands on the horizon like mountains; beside it hangs a Designer ID card. Hello, I'm Jana, designer and content creator." width="100%" />
+  <img src="assets/header.png" alt="A room at sunset: warm light through the window falls on a Designer ID card for جنى. Hello, I am Jana, designer and content creator." width="100%" />
 </p>
 
 <p align="center">
